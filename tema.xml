@@ -897,7 +897,7 @@ $('#tf').onchange=function(){var f=this.files[0];if(!f)return;stop();msg.textCon
 $('#tcam').onclick=function(){if(!navigator.mediaDevices){msg.textContent='Bu tarayıcı kamerayı desteklemiyor; fotoğraf yükleyin.';return}msg.textContent='Kamera açılıyor…';
 navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:960}},audio:false}).then(function(st){stream=st;vid=document.createElement('video');vid.playsInline=true;vid.muted=true;vid.srcObject=st;return vid.play().then(loadFL)}).then(function(fl){return setMode(fl,'VIDEO').then(function(){msg.textContent='';var last=-1;(function loop(){if(!stream)return;if(vid.currentTime!==last&&vid.videoWidth){last=vid.currentTime;var r=fl.detectForVideo(vid,performance.now());paint(vid,vid.videoWidth,vid.videoHeight,r.faceLandmarks&&r.faceLandmarks[0],true)}raf=requestAnimationFrame(loop)})()})}).catch(function(){stop();msg.textContent='Kamera açılamadı. İzin verin ya da fotoğraf yükleyin.'})}}
 
-$('#logo').onclick=function(e){if(document.body.classList.contains('pp')||document.body.classList.contains('sp'))return;e.preventDefault();close(true);if(ov2.classList.contains('on'))close2();menu(false);history.pushState({},'',location.pathname);scrollTo({top:0,behavior:'smooth'})};
+
 favUI();
 /* ürün sayfaları (Blogger yazıları) */
 function cmp(s){return fold(s).replace(/ /g,'')}
