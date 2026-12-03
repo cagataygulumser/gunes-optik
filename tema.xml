@@ -430,6 +430,16 @@ html{scroll-padding-top:74px}
 @media(max-width:820px){.hd .srb{margin-left:auto}.hd .lng{margin-left:0}.fg{grid-template-columns:1fr 1fr;gap:26px 18px}.ci2{grid-template-columns:1fr}.ck{left:10px;right:10px;bottom:10px;width:auto}.ft{padding-bottom:96px}}
 .ft .btn svg{width:18px;height:18px;margin:0}
 
+/* v4.1: favori kutuları panelle aynı dilde */
+.tile{isolation:isolate;background:radial-gradient(120% 80% at 105% 115%,#FFF1A6 0%,#FFF8D4 26%,#FFFDF2 52%,#fff 78%);border:1px solid #F3EDC9}
+.tile::before{content:"";position:absolute;z-index:-1;border-radius:50%;border:1px solid rgba(20,21,22,.07);right:-30%;bottom:-46%;width:96%;aspect-ratio:1;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.tile:hover{background:radial-gradient(120% 80% at 105% 115%,#FFE65A 0%,#FFF2A8 30%,#FFFAE0 58%,#fff 84%);transform:translateY(-3px);box-shadow:0 22px 44px -30px rgba(120,95,0,.5)}
+.tile:hover::before{transform:scale(1.12)}
+.tn{color:var(--ink);background:rgba(255,255,255,.8);border:1px solid #F0EACB;border-radius:99px;padding:5px 11px;top:16px;left:16px;font-size:12px}
+.tb i{background:var(--ink);color:#fff}
+.tile:hover .tb i{background:var(--ink);color:var(--sun)}
+.tb small{color:#6b6750}
+
 .gizli{display:none!important}]]></b:skin>
 </head>
 <body>
