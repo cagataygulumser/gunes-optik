@@ -4,7 +4,7 @@
 <head>
 <meta charset='utf-8'/>
 <meta content='width=device-width,initial-scale=1' name='viewport'/>
-<b:if cond='data:view.isSingleItem'><title><data:view.title.escaped/> | Güneş Optik Tekirdağ</title><b:else/><title>Güneş Optik | Tekirdağ Güneş Gözlüğü Mağazası</title>
+<b:if cond='data:view.isSingleItem'><title><b:switch var='data:view.title'><b:case value='Hakkimizda'/>Hakkımızda<b:case value='Iletisim'/>İletişim<b:case value='Sik sorulan sorular'/>Sık sorulan sorular<b:case value='Cerez politikasi'/>Çerez politikası<b:case value='Kullanim kosullari'/>Kullanım koşulları<b:default/><data:view.title.escaped/></b:switch> | Güneş Optik Tekirdağ</title><b:else/><title>Güneş Optik | Tekirdağ Güneş Gözlüğü Mağazası</title>
 <meta content='Tekirdağ’da orijinal güneş gözlükleri: Prada, Persol, Burberry, Miu Miu, Emporio Armani, Carrera ve daha fazlası. Modeli seçin, mağazada deneyin.' name='description'/></b:if>
 <meta content='#FBE115' name='theme-color'/>
 <meta content='website' property='og:type'/>
